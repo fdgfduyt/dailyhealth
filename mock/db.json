@@ -1,0 +1,48 @@
+{
+    "users": [
+        {
+            "id": "u1",
+            "username": "20230001",
+            "password": "123456",
+            "name": "张三",
+            "role": "user"
+        }
+    ],
+    "records": [
+        {
+            "id": "r1",
+            "userId": "u1",
+            "date": "2026-11-28",
+            "temperature": 36.5,
+            "health": "健康"
+        }
+    ],
+    "courses": [
+        {
+            "id": "c1",
+            "name": "高等数学",
+            "day": 1,
+            "time": "08:00-09:40"
+        }
+    ],
+    "articles": [
+        {
+            "id": "k1",
+            "cat": "作息睡眠",
+            "title": "大学生如何保持规律作息",
+            "content": "..."
+        }
+    ],
+    "leaves": [],
+    "meals": [],
+    "workouts": [],
+    "bookmarks": [],
+    "contacts": [],
+    "resetRequests": [],
+    "pets": {},
+    "notice": {
+        "id": "n1",
+        "title": "校园健康打卡提醒",
+        "body": "..."
+    }
+}
